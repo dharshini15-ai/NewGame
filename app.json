@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "NewGame",
+    "slug": "NewGame",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/WaterSort.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "",
+        "foregroundImage": "./assets/WaterSort.png",
+        "backgroundImage": "./assets/WaterSort.png",
+        "monochromeImage": "./assets/WaterSort.png"
+      },
+      "package": "com.dharshinirajesh.NewGame"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b4468ee8-315e-4b5c-8abb-0369e24e5cc0"
+      }
+    }
+  }
+}
